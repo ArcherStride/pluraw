@@ -1,0 +1,16 @@
+{
+  "policy_window": {
+    "start": "2025-07-01",
+    "end": "2025-08-15"
+  },
+  "universe": [
+    "cn:SSE.600519",
+    "cn:SZSE.300750",
+    "cn:SSE.601318"
+  ],
+  "pit_policy": {
+    "history_fields": "earlier completed observations only",
+    "baseline_usage": "retained but not used for filtering, scoring, or ranking"
+  },
+  "mode": "tiny-fixture"
+}

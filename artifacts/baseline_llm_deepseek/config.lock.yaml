@@ -1,0 +1,121 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+study:
+  start_date: '2025-06-01'
+  end_date: '2026-08-01'
+  use_fixture: false
+  autofetch_missing_bars: true
+signal:
+  premarket_start_hour: 15
+  premarket_end_hour: 9
+  min_impact_strength: 0.3
+  min_mechanism_score: 0.4
+  require_clear_role: true
+  allowed_directions:
+  - positive
+  - bullish
+  - 利多
+  - 看多
+  - 偏多
+  max_entries_per_day: 50
+  max_per_template_per_day: 12
+  hard_evidence_terms:
+  - 订单
+  - 涨价
+  - 扩产
+  - 中标
+  - 批复
+  - 量产
+  - 签约
+  - 提价
+  - 突破
+  negative_terms:
+  - 下调
+  - 亏损
+  - 减持
+  - 调查
+  - 违约
+  - 召回
+  - 造假
+  - 处罚
+  - 立案
+  templates:
+  - id: demand_growth
+    base_score: 0.42
+    keywords:
+    - 需求增长
+    - 需求旺盛
+    - 订单饱满
+    - 销量增长
+    - 出货量
+    - 供不应求
+  - id: product_price_hike
+    base_score: 0.45
+    keywords:
+    - 涨价
+    - 提价
+    - 价格上调
+    - 上调报价
+    - 产品提价
+  - id: supply_tightening
+    base_score: 0.43
+    keywords:
+    - 供给收缩
+    - 停产
+    - 减产
+    - 产能出清
+    - 供给紧张
+    - 限产
+  - id: policy_tailwind
+    base_score: 0.4
+    keywords:
+    - 政策支持
+    - 补贴
+    - 鼓励
+    - 试点
+    - 纳入目录
+    - 批复
+  - id: tech_breakthrough
+    base_score: 0.44
+    keywords:
+    - 技术突破
+    - 量产
+    - 良率
+    - 突破
+    - 首创
+    - 专利
+  - id: customer_expansion
+    base_score: 0.41
+    keywords:
+    - 大客户
+    - 扩产
+    - 新建产能
+    - 加单
+    - 定点
+    - 中标
+gate:
+  mode: deepseek
+  min_mechanism_for_trade: 0.4
+  max_entries_after: 10
+  use_cache: true
+  workers: 80
+  model: deepseek-v4-flash
+  thinking_disabled: true
+  save_io: true
+  prompt_version: event_structure_v1_top50
+  market_context:
+    significant_return_5d_pct: 5.0
+    significant_slope_pct_per_day: 0.8
+    significant_slope_change_pct_per_day: 0.5
+    significant_return_zscore: 1.5
+portfolio:
+  initial_cash: 1000000
+  max_positions: 20
+  target_weight: 0.05
+  max_hold_trading_days: 20
+  ema_span: 20
+  slippage_bps: 5
+  commission_rate: 0.0003
+  min_commission: 5.0
+  stamp_tax_rate: 0.0005
+  transfer_fee_rate: 1.0e-05
+  lot_size: 100

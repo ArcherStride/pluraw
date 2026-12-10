@@ -1,0 +1,61 @@
+{
+  "metrics": {
+    "total_return": 0.6941225325601756,
+    "ann_return": 0.5964238946005849,
+    "ann_volatility": 0.31757023222739394,
+    "sharpe": 1.6207505482660045,
+    "max_drawdown": -0.20479602346584003,
+    "turnover": 76.23108254820384,
+    "win_rate": 0.45548387096774196,
+    "closed_rounds": 775,
+    "initial_cash": 1000000.0,
+    "final_equity": 1694122.5325601758,
+    "n_trades": 1570,
+    "n_buys": 795,
+    "n_sells": 775,
+    "total_commission": 32115.80265585,
+    "total_stamp_tax": 26513.205265750003,
+    "total_transfer_fee": 1069.6995182300002,
+    "total_slippage_cost": 53484.76,
+    "total_costs": 113183.46743983001,
+    "benchmark_SSE_total_return": 0.1398840949316842,
+    "benchmark_SSE_max_drawdown": -0.1127658646688855,
+    "benchmark_SSE_sharpe": 0.9158983673200131,
+    "benchmark_SSE_ann_volatility": 0.1371815980735632,
+    "benchmark_CSI300_total_return": 0.191116737491545,
+    "benchmark_CSI300_max_drawdown": -0.10486141138940996,
+    "benchmark_CSI300_sharpe": 0.9929991391267179,
+    "benchmark_CSI300_ann_volatility": 0.17109000718244013
+  },
+  "n_candidates": 2711,
+  "n_instruments_scanned": 5600,
+  "start": "2025-06-01",
+  "end": "2026-08-01",
+  "generated_at": "2026-08-11T20:31:26",
+  "llm_cost": {
+    "generated_at": "2026-08-11T20:12:40",
+    "n_calls_total": 6665,
+    "n_api_calls": 6665,
+    "n_local_cache_hits": 0,
+    "tokens": {
+      "prompt_tokens": 8771563,
+      "completion_tokens": 835267,
+      "prompt_cache_hit_tokens": 6644096,
+      "prompt_cache_miss_tokens": 2127467,
+      "reasoning_tokens": 0
+    },
+    "total_cost_cny": 3.930883,
+    "currency": "CNY",
+    "pricing": {
+      "input_cache_hit_cny_per_m": 0.02,
+      "input_cache_miss_cny_per_m": 1.0,
+      "output_cny_per_m": 2.0
+    },
+    "model": "deepseek-v4-flash",
+    "thinking": "disabled",
+    "files": {
+      "usage_jsonl": "artifacts/baseline_llm_deepseek/data/llm_usage.jsonl",
+      "io_dir": "artifacts/baseline_llm_deepseek/data/llm_io"
+    }
+  }
+}

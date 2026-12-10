@@ -1,0 +1,36 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "luojilongxia-eventcausal"
+version = "1.0.0"
+description = "Auditable event-driven research kit using luojilongxia instrument-events API"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+authors = [{ name = "luojilongxia" }]
+dependencies = [
+  "httpx>=0.27",
+  "pandas>=2.0",
+  "pyyaml>=6.0",
+  "numpy>=1.26",
+  "pyarrow>=14.0",
+  "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+luojilongxia-prepare-data = "luojilongxia_eventcausal.cli:prepare_data_main"
+luojilongxia-run-baseline = "luojilongxia_eventcausal.cli:run_baseline_main"
+luojilongxia-run-study = "luojilongxia_eventcausal.cli:run_study_main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

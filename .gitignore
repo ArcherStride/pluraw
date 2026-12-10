@@ -1,0 +1,32 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+.env
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.DS_Store
+logs/
+
+# Large frozen assets (download separately)
+data/downloads/*
+!data/downloads/.gitkeep
+data/cache/
+*.tar.gz
+*.parquet
+
+# Study outputs: keep only locked baseline + DeepSeek structural veto
+artifacts/*/
+!artifacts/baseline/
+!artifacts/baseline_llm_deepseek/
+artifacts/baseline/.cache/
+artifacts/baseline_llm_deepseek/data/llm_io/
+artifacts/*.bak*/
+artifacts/*_window_*/
+artifacts/*_recheck*/

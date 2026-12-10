@@ -1,0 +1,22 @@
+{
+  "n_calls": 6665,
+  "assumptions": {
+    "prompt_tokens_per_call": 1200.0,
+    "cached_prompt_share": 0.75,
+    "completion_tokens_per_call": 120.0,
+    "thinking": "disabled"
+  },
+  "tokens": {
+    "prompt_cache_hit_tokens": 5997600.0,
+    "prompt_cache_miss_tokens": 2000400.0,
+    "completion_tokens": 799800.0,
+    "prompt_tokens": 7998000.0
+  },
+  "total_cost_cny": 3.719952,
+  "pricing": {
+    "input_cache_hit_cny_per_m": 0.02,
+    "input_cache_miss_cny_per_m": 1.0,
+    "output_cny_per_m": 2.0
+  },
+  "currency": "CNY"
+}

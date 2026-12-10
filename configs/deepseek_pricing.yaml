@@ -1,0 +1,26 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# DeepSeek public API list prices for research cost accounting (CNY / 1M tokens).
+# Update this file when DeepSeek publishes new rates. No API keys here.
+
+currency: CNY
+unit: per_1m_tokens
+model_default: deepseek-v4-flash
+thinking_default: disabled
+
+# Official-style rates provided for this research kit (user-facing):
+pricing:
+  input_cache_hit_cny_per_m: 0.02
+  input_cache_miss_cny_per_m: 1.0
+  output_cny_per_m: 2.0
+
+# Rough size assumptions used only for *pre-run estimates* (actuals come from API usage).
+estimate_defaults:
+  prompt_tokens_per_call: 1200
+  cached_prompt_share: 0.75
+  completion_tokens_per_call: 120  # categorical structure fields, thinking disabled
+  n_rule_recall_calls_reference: 5143  # rule Top50 then keep Top10 survivors
+
+notes:
+  - Gate calls should set thinking.type=disabled; thinking mode inflates output tokens heavily.
+  - Local disk cache hits (llm_gate_cache/) cost 0 and are labeled source=local_cache.
+  - Per-call actual usage is written under artifacts/<study>/data/llm_usage.jsonl
